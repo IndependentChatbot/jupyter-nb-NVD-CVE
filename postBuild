@@ -1,4 +1,4 @@
 #!/bin/bash
 
 #for testing purposes on Binder load in browser
-wget -q -O natural-gas-price-since1997.csv "https://datahub.io/core/natural-gas/_r/-/data/monthly-processed.csv" 
+wget -q -O ./data/natural-gas-price-since1997.csv "https://datahub.io/core/natural-gas/_r/-/data/monthly-processed.csv" 
