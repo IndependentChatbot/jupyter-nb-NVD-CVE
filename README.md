@@ -33,3 +33,9 @@ find ./2026 -type f -name 'CVE-*.json' | wc -l -c
 #careful, lots of data to process!
 #find ./2026 -type f -name 'CVE-*.json' -exec wc -l -c {} +
 ```
+
+References:
+
+1. CVEProject. *Github*. 2026. [cve-schema](https://github.com/CVEProject/cve-schema/blob/main/schema/CVE_Record_Format.json) Last accessed: Dec 5, 2026.
+
+2. R. Byers, C. Turner, T. Brewer. National Vulnerability Database, National Institute of Standards and Technology. 2022. (https://doi.org/10.18434/M3436)
