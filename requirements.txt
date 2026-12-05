@@ -1,0 +1,6 @@
+datapackage
+matplotlib
+numpy
+pandas
+requests
+statsmodels
